@@ -1,0 +1,324 @@
+WARNING 2026-05-26 00:14:04,790 log 554762 139634017302272 Not Found: /
+WARNING 2026-05-26 00:14:04,790 log 554762 139634017302272 Not Found: /
+WARNING 2026-05-26 00:14:04,791 basehttp 554762 139634017302272 "GET / HTTP/1.1" 404 2303
+WARNING 2026-05-26 00:14:04,791 basehttp 554762 139634017302272 "GET / HTTP/1.1" 404 2303
+WARNING 2026-05-26 00:14:04,829 log 554762 139634017302272 Not Found: /favicon.ico
+WARNING 2026-05-26 00:14:04,829 log 554762 139634017302272 Not Found: /favicon.ico
+WARNING 2026-05-26 00:14:04,829 basehttp 554762 139634017302272 "GET /favicon.ico HTTP/1.1" 404 2354
+WARNING 2026-05-26 00:14:04,829 basehttp 554762 139634017302272 "GET /favicon.ico HTTP/1.1" 404 2354
+WARNING 2026-05-27 20:53:41,344 log 44156 140565352019712 Not Found: /
+WARNING 2026-05-27 20:53:41,344 log 44156 140565352019712 Not Found: /
+WARNING 2026-05-27 20:53:41,346 basehttp 44156 140565352019712 "GET / HTTP/1.1" 404 2646
+WARNING 2026-05-27 20:53:41,346 basehttp 44156 140565352019712 "GET / HTTP/1.1" 404 2646
+WARNING 2026-05-27 20:53:41,380 log 44156 140565352019712 Not Found: /favicon.ico
+WARNING 2026-05-27 20:53:41,380 log 44156 140565352019712 Not Found: /favicon.ico
+WARNING 2026-05-27 20:53:41,380 basehttp 44156 140565352019712 "GET /favicon.ico HTTP/1.1" 404 2697
+WARNING 2026-05-27 20:53:41,380 basehttp 44156 140565352019712 "GET /favicon.ico HTTP/1.1" 404 2697
+WARNING 2026-05-27 20:54:24,476 log 44156 140565333399296 Method Not Allowed: /api/v1/auth/login/
+WARNING 2026-05-27 20:54:24,476 log 44156 140565333399296 Method Not Allowed: /api/v1/auth/login/
+WARNING 2026-05-27 20:54:24,476 basehttp 44156 140565333399296 "GET /api/v1/auth/login/ HTTP/1.1" 405 40
+WARNING 2026-05-27 20:54:24,476 basehttp 44156 140565333399296 "GET /api/v1/auth/login/ HTTP/1.1" 405 40
+WARNING 2026-05-27 21:00:48,818 log 44156 140565333399296 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-27 21:00:48,818 log 44156 140565333399296 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-27 21:00:48,818 basehttp 44156 140565333399296 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-27 21:00:48,818 basehttp 44156 140565333399296 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-27 21:00:49,136 log 44156 140565333399296 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-27 21:00:49,136 log 44156 140565333399296 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-27 21:00:49,136 basehttp 44156 140565333399296 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-27 21:00:49,136 basehttp 44156 140565333399296 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-27 21:01:03,392 log 44156 140565333399296 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-27 21:01:03,392 log 44156 140565333399296 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-27 21:01:03,393 basehttp 44156 140565333399296 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-27 21:01:03,393 basehttp 44156 140565333399296 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-27 21:01:03,609 log 44156 140565333399296 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-27 21:01:03,609 log 44156 140565333399296 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-27 21:01:03,610 basehttp 44156 140565333399296 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-27 21:01:03,610 basehttp 44156 140565333399296 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-27 21:01:12,938 log 44156 140565333399296 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-27 21:01:12,938 log 44156 140565333399296 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-27 21:01:12,939 basehttp 44156 140565333399296 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-27 21:01:12,939 basehttp 44156 140565333399296 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-27 21:01:13,155 log 44156 140565333399296 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-27 21:01:13,155 log 44156 140565333399296 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-27 21:01:13,155 basehttp 44156 140565333399296 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-27 21:01:13,155 basehttp 44156 140565333399296 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+ERROR 2026-05-27 21:18:29,257 log 112951 140238650259200 Internal Server Error: /api/v1/auth/login/
+Traceback (most recent call last):
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/django/views/decorators/csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/rest_framework/views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/rest_framework/views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/rest_framework/views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/rest_framework/views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/apps/accounts/views.py", line 44, in post
+    user=user,
+UnboundLocalError: local variable 'user' referenced before assignment
+ERROR 2026-05-27 21:18:29,257 log 112951 140238650259200 Internal Server Error: /api/v1/auth/login/
+Traceback (most recent call last):
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/django/views/decorators/csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/rest_framework/views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/rest_framework/views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/rest_framework/views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/rest_framework/views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/apps/accounts/views.py", line 44, in post
+    user=user,
+UnboundLocalError: local variable 'user' referenced before assignment
+ERROR 2026-05-27 21:18:29,257 basehttp 112951 140238650259200 "POST /api/v1/auth/login/ HTTP/1.1" 500 98404
+ERROR 2026-05-27 21:18:29,257 basehttp 112951 140238650259200 "POST /api/v1/auth/login/ HTTP/1.1" 500 98404
+WARNING 2026-05-27 21:19:31,601 log 112951 140238632163072 Not Found: /api/v1/chat/conversations/
+WARNING 2026-05-27 21:19:31,601 log 112951 140238632163072 Not Found: /api/v1/chat/conversations/
+WARNING 2026-05-27 21:19:31,601 basehttp 112951 140238632163072 "GET /api/v1/chat/conversations/ HTTP/1.1" 404 2742
+WARNING 2026-05-27 21:19:31,601 basehttp 112951 140238632163072 "GET /api/v1/chat/conversations/ HTTP/1.1" 404 2742
+WARNING 2026-05-27 21:19:31,632 log 112951 140238632163072 Not Found: /favicon.ico
+WARNING 2026-05-27 21:19:31,632 log 112951 140238632163072 Not Found: /favicon.ico
+WARNING 2026-05-27 21:19:31,632 basehttp 112951 140238632163072 "GET /favicon.ico HTTP/1.1" 404 2697
+WARNING 2026-05-27 21:19:31,632 basehttp 112951 140238632163072 "GET /favicon.ico HTTP/1.1" 404 2697
+ERROR 2026-05-27 21:20:12,972 log 112951 140238650259200 Internal Server Error: /api/v1/auth/login/
+Traceback (most recent call last):
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/django/views/decorators/csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/rest_framework/views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/rest_framework/views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/rest_framework/views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/rest_framework/views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/apps/accounts/views.py", line 44, in post
+    user=user,
+UnboundLocalError: local variable 'user' referenced before assignment
+ERROR 2026-05-27 21:20:12,972 log 112951 140238650259200 Internal Server Error: /api/v1/auth/login/
+Traceback (most recent call last):
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/django/views/decorators/csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/rest_framework/views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/rest_framework/views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/rest_framework/views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/venv/lib/python3.8/site-packages/rest_framework/views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/home/test/Desktop/Python_Project/internaldesk/backend/apps/accounts/views.py", line 44, in post
+    user=user,
+UnboundLocalError: local variable 'user' referenced before assignment
+ERROR 2026-05-27 21:20:12,972 basehttp 112951 140238650259200 "POST /api/v1/auth/login/ HTTP/1.1" 500 98404
+ERROR 2026-05-27 21:20:12,972 basehttp 112951 140238650259200 "POST /api/v1/auth/login/ HTTP/1.1" 500 98404
+WARNING 2026-05-27 21:23:00,272 log 127882 139989652981504 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-27 21:23:00,272 log 127882 139989652981504 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-27 21:23:00,280 basehttp 127882 139989652981504 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-27 21:23:00,280 basehttp 127882 139989652981504 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-27 21:23:09,294 log 127882 139989652981504 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-27 21:23:09,294 log 127882 139989652981504 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-27 21:23:09,294 basehttp 127882 139989652981504 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-27 21:23:09,294 basehttp 127882 139989652981504 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-27 21:23:15,578 log 127882 139989652981504 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-27 21:23:15,578 log 127882 139989652981504 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-27 21:23:15,578 basehttp 127882 139989652981504 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-27 21:23:15,578 basehttp 127882 139989652981504 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-27 21:23:44,356 log 127882 139989652981504 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-27 21:23:44,356 log 127882 139989652981504 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-27 21:23:44,356 basehttp 127882 139989652981504 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-27 21:23:44,356 basehttp 127882 139989652981504 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-27 21:24:06,961 log 127882 139989652981504 Forbidden: /api/v1/reports/dashboard/
+WARNING 2026-05-27 21:24:06,961 log 127882 139989652981504 Forbidden: /api/v1/reports/dashboard/
+WARNING 2026-05-27 21:24:06,962 basehttp 127882 139989652981504 "GET /api/v1/reports/dashboard/ HTTP/1.1" 403 63
+WARNING 2026-05-27 21:24:06,962 basehttp 127882 139989652981504 "GET /api/v1/reports/dashboard/ HTTP/1.1" 403 63
+WARNING 2026-05-27 21:24:07,024 log 127882 139989652981504 Forbidden: /api/v1/reports/dashboard/
+WARNING 2026-05-27 21:24:07,024 log 127882 139989652981504 Forbidden: /api/v1/reports/dashboard/
+WARNING 2026-05-27 21:24:07,025 basehttp 127882 139989652981504 "GET /api/v1/reports/dashboard/ HTTP/1.1" 403 63
+WARNING 2026-05-27 21:24:07,025 basehttp 127882 139989652981504 "GET /api/v1/reports/dashboard/ HTTP/1.1" 403 63
+WARNING 2026-05-27 21:24:47,318 log 127882 139989643802368 Forbidden: /api/v1/reports/dashboard/
+WARNING 2026-05-27 21:24:47,318 log 127882 139989643802368 Forbidden: /api/v1/reports/dashboard/
+WARNING 2026-05-27 21:24:47,319 basehttp 127882 139989643802368 "GET /api/v1/reports/dashboard/ HTTP/1.1" 403 63
+WARNING 2026-05-27 21:24:47,319 basehttp 127882 139989643802368 "GET /api/v1/reports/dashboard/ HTTP/1.1" 403 63
+WARNING 2026-05-27 21:24:47,329 log 127882 139989643802368 Forbidden: /api/v1/reports/dashboard/
+WARNING 2026-05-27 21:24:47,329 log 127882 139989643802368 Forbidden: /api/v1/reports/dashboard/
+WARNING 2026-05-27 21:24:47,329 basehttp 127882 139989643802368 "GET /api/v1/reports/dashboard/ HTTP/1.1" 403 63
+WARNING 2026-05-27 21:24:47,329 basehttp 127882 139989643802368 "GET /api/v1/reports/dashboard/ HTTP/1.1" 403 63
+WARNING 2026-05-27 21:26:40,664 log 127882 139989652981504 Forbidden: /api/v1/auth/departments/
+WARNING 2026-05-27 21:26:40,664 log 127882 139989652981504 Forbidden: /api/v1/auth/departments/
+WARNING 2026-05-27 21:26:40,672 basehttp 127882 139989652981504 "GET /api/v1/auth/departments/ HTTP/1.1" 403 63
+WARNING 2026-05-27 21:26:40,672 basehttp 127882 139989652981504 "GET /api/v1/auth/departments/ HTTP/1.1" 403 63
+WARNING 2026-05-27 21:26:40,738 log 127882 139989652981504 Forbidden: /api/v1/auth/departments/
+WARNING 2026-05-27 21:26:40,738 log 127882 139989652981504 Forbidden: /api/v1/auth/departments/
+WARNING 2026-05-27 21:26:40,738 basehttp 127882 139989652981504 "GET /api/v1/auth/departments/ HTTP/1.1" 403 63
+WARNING 2026-05-27 21:26:40,738 basehttp 127882 139989652981504 "GET /api/v1/auth/departments/ HTTP/1.1" 403 63
+WARNING 2026-05-27 21:27:48,857 log 127882 139989652981504 Forbidden: /api/v1/auth/departments/
+WARNING 2026-05-27 21:27:48,857 log 127882 139989652981504 Forbidden: /api/v1/auth/departments/
+WARNING 2026-05-27 21:27:48,865 basehttp 127882 139989652981504 "GET /api/v1/auth/departments/ HTTP/1.1" 403 63
+WARNING 2026-05-27 21:27:48,865 basehttp 127882 139989652981504 "GET /api/v1/auth/departments/ HTTP/1.1" 403 63
+WARNING 2026-05-27 21:27:48,876 log 127882 139989652981504 Forbidden: /api/v1/auth/departments/
+WARNING 2026-05-27 21:27:48,876 log 127882 139989652981504 Forbidden: /api/v1/auth/departments/
+WARNING 2026-05-27 21:27:48,877 basehttp 127882 139989652981504 "GET /api/v1/auth/departments/ HTTP/1.1" 403 63
+WARNING 2026-05-27 21:27:48,877 basehttp 127882 139989652981504 "GET /api/v1/auth/departments/ HTTP/1.1" 403 63
+WARNING 2026-05-27 21:28:34,940 log 127882 139989652981504 Forbidden: /api/v1/auth/departments/
+WARNING 2026-05-27 21:28:34,940 log 127882 139989652981504 Forbidden: /api/v1/auth/departments/
+WARNING 2026-05-27 21:28:34,940 basehttp 127882 139989652981504 "GET /api/v1/auth/departments/ HTTP/1.1" 403 63
+WARNING 2026-05-27 21:28:34,940 basehttp 127882 139989652981504 "GET /api/v1/auth/departments/ HTTP/1.1" 403 63
+WARNING 2026-05-27 21:28:34,951 log 127882 139989652981504 Forbidden: /api/v1/auth/departments/
+WARNING 2026-05-27 21:28:34,951 log 127882 139989652981504 Forbidden: /api/v1/auth/departments/
+WARNING 2026-05-27 21:28:34,951 basehttp 127882 139989652981504 "GET /api/v1/auth/departments/ HTTP/1.1" 403 63
+WARNING 2026-05-27 21:28:34,951 basehttp 127882 139989652981504 "GET /api/v1/auth/departments/ HTTP/1.1" 403 63
+WARNING 2026-05-27 22:41:07,852 log 127882 139989652981504 Forbidden: /api/v1/auth/departments/
+WARNING 2026-05-27 22:41:07,852 log 127882 139989652981504 Forbidden: /api/v1/auth/departments/
+WARNING 2026-05-27 22:41:07,860 basehttp 127882 139989652981504 "GET /api/v1/auth/departments/ HTTP/1.1" 403 63
+WARNING 2026-05-27 22:41:07,860 basehttp 127882 139989652981504 "GET /api/v1/auth/departments/ HTTP/1.1" 403 63
+WARNING 2026-05-27 22:41:07,870 log 127882 139989652981504 Forbidden: /api/v1/auth/departments/
+WARNING 2026-05-27 22:41:07,870 log 127882 139989652981504 Forbidden: /api/v1/auth/departments/
+WARNING 2026-05-27 22:41:07,870 basehttp 127882 139989652981504 "GET /api/v1/auth/departments/ HTTP/1.1" 403 63
+WARNING 2026-05-27 22:41:07,870 basehttp 127882 139989652981504 "GET /api/v1/auth/departments/ HTTP/1.1" 403 63
+WARNING 2026-05-27 22:43:34,161 log 127882 139989643802368 Forbidden: /api/v1/auth/departments/
+WARNING 2026-05-27 22:43:34,161 log 127882 139989643802368 Forbidden: /api/v1/auth/departments/
+WARNING 2026-05-27 22:43:34,162 basehttp 127882 139989643802368 "GET /api/v1/auth/departments/ HTTP/1.1" 403 63
+WARNING 2026-05-27 22:43:34,162 basehttp 127882 139989643802368 "GET /api/v1/auth/departments/ HTTP/1.1" 403 63
+WARNING 2026-05-27 22:43:34,185 log 127882 139989643802368 Forbidden: /api/v1/auth/departments/
+WARNING 2026-05-27 22:43:34,185 log 127882 139989643802368 Forbidden: /api/v1/auth/departments/
+WARNING 2026-05-27 22:43:34,185 basehttp 127882 139989643802368 "GET /api/v1/auth/departments/ HTTP/1.1" 403 63
+WARNING 2026-05-27 22:43:34,185 basehttp 127882 139989643802368 "GET /api/v1/auth/departments/ HTTP/1.1" 403 63
+WARNING 2026-05-28 17:28:27,971 log 57393 139683323959040 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-28 17:28:27,971 log 57393 139683323959040 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-28 17:28:27,971 basehttp 57393 139683323959040 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-28 17:28:27,971 basehttp 57393 139683323959040 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-28 17:28:35,704 log 57393 139683323959040 Forbidden: /api/v1/reports/dashboard/
+WARNING 2026-05-28 17:28:35,704 log 57393 139683323959040 Forbidden: /api/v1/reports/dashboard/
+WARNING 2026-05-28 17:28:35,704 basehttp 57393 139683323959040 "GET /api/v1/reports/dashboard/ HTTP/1.1" 403 63
+WARNING 2026-05-28 17:28:35,704 basehttp 57393 139683323959040 "GET /api/v1/reports/dashboard/ HTTP/1.1" 403 63
+WARNING 2026-05-28 17:28:35,771 log 57393 139683323959040 Forbidden: /api/v1/reports/dashboard/
+WARNING 2026-05-28 17:28:35,771 log 57393 139683323959040 Forbidden: /api/v1/reports/dashboard/
+WARNING 2026-05-28 17:28:35,771 basehttp 57393 139683323959040 "GET /api/v1/reports/dashboard/ HTTP/1.1" 403 63
+WARNING 2026-05-28 17:28:35,771 basehttp 57393 139683323959040 "GET /api/v1/reports/dashboard/ HTTP/1.1" 403 63
+WARNING 2026-05-28 17:35:06,323 log 61083 140415298696960 Forbidden: /api/v1/auth/users/
+WARNING 2026-05-28 17:35:06,323 log 61083 140415298696960 Forbidden: /api/v1/auth/users/
+WARNING 2026-05-28 17:35:06,323 basehttp 61083 140415298696960 "GET /api/v1/auth/users/?role=it_staff&is_active=true HTTP/1.1" 403 63
+WARNING 2026-05-28 17:35:06,323 basehttp 61083 140415298696960 "GET /api/v1/auth/users/?role=it_staff&is_active=true HTTP/1.1" 403 63
+WARNING 2026-05-28 17:35:06,336 log 61083 140415298696960 Forbidden: /api/v1/auth/users/
+WARNING 2026-05-28 17:35:06,336 log 61083 140415298696960 Forbidden: /api/v1/auth/users/
+WARNING 2026-05-28 17:35:06,336 basehttp 61083 140415298696960 "GET /api/v1/auth/users/?role=it_staff&is_active=true HTTP/1.1" 403 63
+WARNING 2026-05-28 17:35:06,336 basehttp 61083 140415298696960 "GET /api/v1/auth/users/?role=it_staff&is_active=true HTTP/1.1" 403 63
+WARNING 2026-05-28 17:38:11,263 log 61083 140415290304256 Forbidden: /api/v1/auth/users/
+WARNING 2026-05-28 17:38:11,263 log 61083 140415290304256 Forbidden: /api/v1/auth/users/
+WARNING 2026-05-28 17:38:11,263 basehttp 61083 140415290304256 "GET /api/v1/auth/users/?role=it_staff&is_active=true HTTP/1.1" 403 63
+WARNING 2026-05-28 17:38:11,263 basehttp 61083 140415290304256 "GET /api/v1/auth/users/?role=it_staff&is_active=true HTTP/1.1" 403 63
+WARNING 2026-05-28 17:38:11,274 log 61083 140415290304256 Forbidden: /api/v1/auth/users/
+WARNING 2026-05-28 17:38:11,274 log 61083 140415290304256 Forbidden: /api/v1/auth/users/
+WARNING 2026-05-28 17:38:11,275 basehttp 61083 140415290304256 "GET /api/v1/auth/users/?role=it_staff&is_active=true HTTP/1.1" 403 63
+WARNING 2026-05-28 17:38:11,275 basehttp 61083 140415290304256 "GET /api/v1/auth/users/?role=it_staff&is_active=true HTTP/1.1" 403 63
+WARNING 2026-05-28 17:40:09,103 log 61083 140415273518848 Not Found: /api/v1/chat/conversations/
+WARNING 2026-05-28 17:40:09,103 log 61083 140415273518848 Not Found: /api/v1/chat/conversations/
+WARNING 2026-05-28 17:40:09,103 basehttp 61083 140415273518848 "GET /api/v1/chat/conversations/ HTTP/1.1" 404 2742
+WARNING 2026-05-28 17:40:09,103 basehttp 61083 140415273518848 "GET /api/v1/chat/conversations/ HTTP/1.1" 404 2742
+WARNING 2026-05-28 17:40:09,125 log 61083 140415273518848 Not Found: /favicon.ico
+WARNING 2026-05-28 17:40:09,125 log 61083 140415273518848 Not Found: /favicon.ico
+WARNING 2026-05-28 17:40:09,125 basehttp 61083 140415273518848 "GET /favicon.ico HTTP/1.1" 404 2697
+WARNING 2026-05-28 17:40:09,125 basehttp 61083 140415273518848 "GET /favicon.ico HTTP/1.1" 404 2697
+WARNING 2026-05-29 08:54:42,496 log 151322 140653300266752 Not Found: /api/v1/chat/conversations/
+WARNING 2026-05-29 08:54:42,496 log 151322 140653300266752 Not Found: /api/v1/chat/conversations/
+WARNING 2026-05-29 08:54:42,496 basehttp 151322 140653300266752 "GET /api/v1/chat/conversations/ HTTP/1.1" 404 2742
+WARNING 2026-05-29 08:54:42,496 basehttp 151322 140653300266752 "GET /api/v1/chat/conversations/ HTTP/1.1" 404 2742
+WARNING 2026-05-29 08:54:45,106 log 151322 140653300266752 Not Found: /api/v1/chat/conversations/
+WARNING 2026-05-29 08:54:45,106 log 151322 140653300266752 Not Found: /api/v1/chat/conversations/
+WARNING 2026-05-29 08:54:45,107 basehttp 151322 140653300266752 "GET /api/v1/chat/conversations/ HTTP/1.1" 404 2742
+WARNING 2026-05-29 08:54:45,107 basehttp 151322 140653300266752 "GET /api/v1/chat/conversations/ HTTP/1.1" 404 2742
+WARNING 2026-05-29 08:55:16,182 log 151322 140653325444864 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-29 08:55:16,182 log 151322 140653325444864 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-29 08:55:16,182 basehttp 151322 140653325444864 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-29 08:55:16,182 basehttp 151322 140653325444864 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:16,128 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:16,128 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:16,129 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:16,129 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:18,579 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:18,579 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:18,579 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:18,579 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:20,844 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:20,844 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:20,845 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:20,845 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:23,293 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:23,293 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:23,294 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:23,294 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:25,594 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:25,594 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:25,595 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:25,595 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:30,853 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:30,853 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:30,854 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:30,854 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:33,175 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:33,175 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:33,175 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:33,175 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:35,781 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:35,781 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:35,782 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:35,782 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:37,996 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:37,996 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:37,996 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:37,996 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:40,062 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:40,062 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:40,062 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:40,062 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:42,159 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:42,159 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:42,159 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:42,159 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:44,292 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:44,292 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:44,292 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:44,292 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:46,259 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:46,259 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:46,260 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:46,260 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:48,851 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:48,851 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:48,851 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:48,851 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:51,924 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:51,924 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:51,924 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:51,924 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:53,946 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:53,946 log 99174 140674501224192 Unauthorized: /api/v1/auth/login/
+WARNING 2026-05-31 20:31:53,946 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
+WARNING 2026-05-31 20:31:53,946 basehttp 99174 140674501224192 "POST /api/v1/auth/login/ HTTP/1.1" 401 63
